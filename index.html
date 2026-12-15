@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Amal Letaief – Ingénieure en génie électrique et automatique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf0f3;--surface:#f8f9fb;--ink:#101a2b;--muted:#4f5c70;--line:#c6cdd7;--blue:#1f4e8c;--yellow:#f2b705;--on-yellow:#101a2b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1522;--surface:#151e2f;--ink:#e9edf3;--muted:#a3afc1;--line:#2c3a52;--blue:#7fb0f0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1522;--surface:#151e2f;--ink:#e9edf3;--muted:#a3afc1;--line:#2c3a52;--blue:#7fb0f0;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Archivo","Arial Narrow",sans-serif;font-stretch:80%;line-height:1.05;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem}
+header.top b{font:700 1.15rem "Archivo",sans-serif;font-stretch:80%}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:3rem 0 4rem}
+.hero h1{font-size:clamp(3.2rem,12vw,7.5rem);font-weight:800;font-stretch:75%}
+.hero .role{font-size:clamp(1.15rem,2.4vw,1.5rem);max-width:34ch;margin:1.25rem 0 0;color:var(--muted)}
+.rung{position:relative;display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin:3rem 0 .75rem;padding:1.25rem 0;flex-wrap:wrap}
+.rung::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;background:var(--line);transform:translateY(-50%);transition:background .4s}
+.rung.live::before{background:var(--yellow)}
+.rail{width:10px;align-self:stretch;background:var(--ink);border-radius:2px;position:relative;z-index:1;min-height:56px}
+.contact{position:relative;z-index:1;font:600 .95rem "IBM Plex Sans",sans-serif;padding:.7rem 1rem;border:2px solid var(--ink);background:var(--surface);color:var(--ink);border-radius:4px;cursor:pointer}
+.contact[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .contact[aria-pressed="true"]{color:#0e1522}}
+.coil{position:relative;z-index:1;padding:.7rem 1.1rem;border:2px solid var(--ink);border-radius:999px;background:var(--surface);font:700 .95rem "Archivo",sans-serif;transition:.4s}
+.rung.live .coil{background:var(--yellow);color:var(--on-yellow);border-color:var(--yellow);box-shadow:0 0 0 6px rgba(242,183,5,.25)}
+.hint{font-size:.95rem;color:var(--muted);margin:0;min-height:1.6em}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.8rem 1.3rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--yellow);border-color:var(--yellow);color:var(--on-yellow)}
+.btn:hover{text-decoration:underline}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(2rem,5vw,3rem);font-weight:800;margin-bottom:2rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.two p{margin:0 0 1rem;max-width:60ch}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{padding:.75rem 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem}
+.facts span{color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0 0 0 1.5rem;border-left:3px solid var(--ink)}
+.tl li{position:relative;padding:0 0 2rem 1rem}
+.tl li::before{content:"";position:absolute;left:calc(-1.5rem - 9px);top:.5rem;width:15px;height:15px;background:var(--yellow);border:3px solid var(--ink);border-radius:50%}
+.tl h3{font-size:1.4rem;font-weight:700}
+.tl .when{color:var(--muted);font-size:.95rem;margin:.15rem 0 .5rem}
+.tl p{margin:0;max-width:65ch}
+.shots{display:grid;gap:.75rem;margin:0 0 1.25rem}
+.shots.pair{grid-template-columns:1fr 1fr}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.shots figcaption{font-size:.88rem;color:var(--muted);margin-top:.35rem}
+.shots.one{max-width:640px}
+.shots.portrait{max-width:380px}
+@media (max-width:760px){.shots.pair{grid-template-columns:1fr}}
+.projects{display:grid;gap:1.25rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--blue);padding:1.5rem 1.5rem 1.4rem}
+.proj:nth-child(2){border-left-color:var(--yellow)}
+.proj h3{font-size:1.7rem;font-weight:700}
+.proj .sub{color:var(--muted);margin:.25rem 0 .9rem}
+.proj p{margin:0 0 1rem;max-width:70ch}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.tags li{font-size:.88rem;padding:.2rem .65rem;border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 3rem}
+.skills h3{font-size:1.2rem;font-weight:700;margin-bottom:.6rem}
+.skills .tags li{background:var(--surface)}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:flex;justify-content:space-between;gap:1.5rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+.edu b{font-weight:600}.edu span{color:var(--muted);white-space:nowrap}
+.contact-list{font-size:1.2rem;display:grid;gap:.6rem}
+.contact-list a{text-decoration-thickness:2px;text-underline-offset:4px}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (max-width:760px){.two,.skills{grid-template-columns:1fr;gap:2rem}.edu li{flex-direction:column;gap:.1rem}.rung{justify-content:center}.rail{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <b>A. Letaief</b>
+  <nav aria-label="Navigation principale">
+    <a href="#profil">Profil</a><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>Amal Letaief</h1>
+  <p class="role">Étudiante ingénieure en génie électrique et automatique, à la recherche d’un stage PFE 2026.</p>
+
+  <div class="rung" id="rung" role="group" aria-label="Schéma à contacts interactif">
+    <div class="rail" aria-hidden="true"></div>
+    <button class="contact" aria-pressed="true" data-k="TIA Portal">TIA Portal</button>
+    <button class="contact" aria-pressed="false" data-k="Modbus">Modbus TCP/IP</button>
+    <button class="contact" aria-pressed="false" data-k="ESP32">ESP32</button>
+    <div class="coil" id="coil">PFE 2026</div>
+    <div class="rail" aria-hidden="true"></div>
+  </div>
+  <p class="hint" id="hint" aria-live="polite">Fermez les trois contacts pour alimenter la sortie.</p>
+
+  <div class="cta">
+    <a class="btn main" href="mailto:amal.letaief@polytechnicien.tn">M’écrire</a>
+    <a class="btn" href="#projets">Voir mes projets</a>
+  </div>
+</div>
+
+<section id="profil">
+  <h2>Profil</h2>
+  <div class="two">
+    <div>
+      <p>Je suis en 5e année du cycle ingénieur à l’École Polytechnique de Sousse. L’automatisme industriel et les nouvelles technologies sont ce qui me motive.</p>
+      <p>Je programme des automates Siemens, je développe la supervision, je travaille sur des systèmes embarqués et sur la communication industrielle. Mes stages en usine et mes projets académiques m’ont appris à concevoir et à intégrer des solutions automatisées et connectées.</p>
+      <p>Je souhaite contribuer à des projets industriels concrets.</p>
+    </div>
+    <ul class="facts">
+      <li><span>Formation</span> Génie électrique et automatique</li>
+      <li><span>École</span> Polytechnique de Sousse</li>
+      <li><span>Recherche</span> Stage PFE 2026</li>
+      <li><span>Langues</span> Français, anglais</li>
+      <li><span>Lieu</span> Zriba, Zaghouan</li>
+    </ul>
+  </div>
+</section>
+
+<section id="parcours">
+  <h2>Parcours professionnel</h2>
+  <ol class="tl">
+    <li><h3>SITEM–SOMFY</h3><div class="when">Stage de perfectionnement · août–septembre 2026</div>
+      <p>Machine AUTOJOB T5 (Siemens S7-1500). J’ai modifié et validé le programme sous TIA Portal (cycle machine, gestion de la panoplie) et mis en place la panoplie automatique planifiée chaque lundi à 08h00. J’ai aussi ajusté les paramètres, traité les défauts et alarmes et mené les essais sur machine.</p></li>
+    <li><h3>Lacroix Electronics</h3><div class="when">Stage de perfectionnement · août 2025</div>
+      <p>Tests de cartes électroniques PCB (ICT et fonctionnels), contrôle qualité et traçabilité. J’ai étudié une machine d’assemblage de cartes.</p></li>
+    <li><h3>CSM-GIAS</h3><div class="when">Stage de fin d’études de licence · février–mai 2024</div>
+      <p>Migration d’un programme automate de STEP 5 vers STEP 7 sur la machine de conditionnement Verpaco : analyse des besoins, spécifications, développement de la commande et de la supervision.</p></li>
+    <li><h3>Plastic Electromechanic Company (PEC)</h3><div class="when">Stage de perfectionnement · janvier–février 2023</div>
+      <p>Étude fonctionnelle d’une machine de soudure ultrason manuelle, puis automatisation par API et capteurs pour améliorer ses performances.</p></li>
+    <li><h3>STEG</h3><div class="when">Stage d’initiation · janvier–février 2022</div>
+      <p>Découverte de l’environnement énergétique, travail en équipe et adaptation au monde professionnel.</p></li>
+  </ol>
+</section>
+
+<section id="projets">
+  <h2>Projets académiques</h2>
+  <div class="projects">
+    <article class="proj">
+      <h3>Centrale à béton intelligente</h3>
+      <p class="sub">Automatisation et supervision industrielle</p>
+      <div class="shots pair"><figure><img src="images/01-vue-hmi-du-pupitre-de-la-centrale-a-beto.jpg" alt="Vue HMI du pupitre de la centrale à béton sous TIA Portal" loading="lazy"><figcaption>Vue du pupitre HMI (TIA Portal)</figcaption></figure><figure><img src="images/02-ecran-de-supervision-node-red-production.jpg" alt="Écran de supervision Node-RED : production et TRS" loading="lazy"><figcaption>Supervision Node-RED : production et TRS</figcaption></figure></div>
+      <p>J’ai programmé un S7-1500 sous TIA Portal pour les séquences de production et relié un automate Delta (logistique) en Modbus TCP/IP. La supervision gère les recettes, les alarmes, la production journalière et le TRS.</p>
+      <ul class="tags"><li>TIA Portal</li><li>S7-1500</li><li>Delta DVP-ES2/EH3</li><li>Modbus TCP/IP</li><li>Node-RED</li><li>ESP32</li><li>MySQL</li></ul>
+    </article>
+    <article class="proj">
+      <h3>AutoWash</h3>
+      <p class="sub">Station de lavage automobile solaire intelligente</p>
+      <div class="shots one"><figure><img src="images/03-maquette-autowash-station-de-lavage-sola.jpg" alt="Maquette AutoWash : station de lavage solaire avec ESP32, monnayeur et pompe" loading="lazy"><figcaption>Maquette AutoWash : panneau solaire, monnayeur, écran LCD et pompe</figcaption></figure></div>
+      <p>Prototype autonome (panneau solaire et batterie) piloté par un ESP32 : paiement par monnayeur, détection du véhicule, niveau d’eau, pompe et arrêt d’urgence. L’utilisateur dispose d’une interface LCD et d’un tableau de bord web.</p>
+      <ul class="tags"><li>ESP32</li><li>Arduino IDE</li><li>Photovoltaïque</li><li>Capteurs</li><li>HTML</li><li>Firebase</li></ul>
+    </article>
+    <article class="proj">
+      <h3>Smart Parking</h3>
+      <p class="sub">Gestion intelligente de stationnement</p>
+      <div class="shots portrait"><figure><img src="images/04-maquette-smart-parking-avec-ecran-lcd-en.jpg" alt="Maquette Smart Parking avec écran LCD, entrée, sortie et deux places" loading="lazy"><figcaption>Maquette Smart Parking : entrée, sortie, places 1 et 2 et écran LCD</figcaption></figure></div>
+      <p>Détection de l’occupation des places, barrière à servomoteur selon la disponibilité et le paiement, et tableau de bord en temps réel (places, recettes, validation).</p>
+      <ul class="tags"><li>ESP32</li><li>Arduino IDE</li><li>Capteurs</li><li>Servomoteur</li><li>LCD</li><li>HTML</li><li>Firebase</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="competences">
+  <h2>Compétences</h2>
+  <div class="skills">
+    <div><h3>Automatisme et supervision</h3><ul class="tags"><li>TIA Portal</li><li>STEP 7</li><li>WinCC</li></ul></div>
+    <div><h3>Embarqué et IoT</h3><ul class="tags"><li>ESP32</li><li>STM32</li><li>Raspberry Pi</li><li>Node-RED</li></ul></div>
+    <div><h3>Communication et données</h3><ul class="tags"><li>Modbus TCP/IP</li><li>MySQL</li><li>Firebase</li></ul></div>
+    <div><h3>Développement et simulation</h3><ul class="tags"><li>Arduino IDE</li><li>LabVIEW</li><li>Proteus 8</li><li>AutoCAD</li><li>VS Code</li></ul></div>
+    <div><h3>Électronique industrielle</h3><ul class="tags"><li>Tests PCB (ICT, fonctionnels)</li><li>Capteurs</li></ul></div>
+    <div><h3>Certification</h3><ul class="tags"><li>Siemens Advanced : évaluation passée, résultats en attente</li></ul></div>
+  </div>
+</section>
+
+<section id="formation">
+  <h2>Formation et engagement</h2>
+  <ul class="edu">
+    <li><b>Cycle ingénieur en génie électrique et automatique, École Polytechnique de Sousse</b><span>2024 – aujourd’hui</span></li>
+    <li><b>Licence en génie électrique (automatisme et informatique industrielle), ISET Nabeul</b><span>2021 – 2024</span></li>
+    <li><b>Baccalauréat sciences techniques, lycée Ibnou Charaf, Zriba-Hammam</b><span>2021</span></li>
+    <li><b>Membre du club de robotique Cyberobot, compétitions interuniversitaires de robotique, projets sociaux et culturels</b><span>Activités</span></li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="max-width:50ch;margin:0 0 1.5rem">Je cherche un stage PFE en automatisme industriel. Écrivez-moi ou appelez-moi.</p>
+  <div class="contact-list">
+    <a href="mailto:amal.letaief@polytechnicien.tn">amal.letaief@polytechnicien.tn</a>
+    <a href="tel:+21697051496">+216 97 051 496</a>
+    <a href="https://linkedin.com/in/amal-letaief-14a57029b" target="_blank" rel="noopener">linkedin.com/in/amal-letaief-14a57029b</a>
+    <span>Zriba, Zaghouan, Tunisie</span>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Amal Letaief</footer>
+</div>
+
+<script>
+(function(){
+  var rung=document.getElementById('rung'),hint=document.getElementById('hint'),btns=rung.querySelectorAll('.contact');
+  function update(){
+    var on=0;btns.forEach(function(b){if(b.getAttribute('aria-pressed')==='true')on++});
+    var live=on===btns.length;
+    rung.classList.toggle('live',live);
+    hint.textContent=live?'Sortie alimentée : TIA Portal, Modbus et ESP32 sont réunis. Disponible pour un PFE en 2026.':'Fermez les trois contacts pour alimenter la sortie.';
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');update();
+  })});
+})();
+</script>
+</body>
+</html>
